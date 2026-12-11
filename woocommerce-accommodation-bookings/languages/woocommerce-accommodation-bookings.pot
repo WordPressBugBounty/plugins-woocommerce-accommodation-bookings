@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: WooCommerce Accommodation Bookings 1.4.1\n"
+"Project-Id-Version: WooCommerce Accommodation Bookings 1.5.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-accommodation-bookings\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-18T09:17:56+00:00\n"
+"POT-Creation-Date: 2026-12-11T06:31:08+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: woocommerce-accommodation-bookings\n"
@@ -64,6 +64,7 @@ msgstr ""
 
 #: includes/admin/class-wc-accommodation-booking-admin-product-settings.php:145
 #: includes/class-wc-accommodation-booking-product-tabs.php:105
+#: includes/class-wc-accommodation-booking-stay-rest.php:113
 msgid "Check-in time"
 msgstr ""
 
@@ -73,6 +74,7 @@ msgstr ""
 
 #: includes/admin/class-wc-accommodation-booking-admin-product-settings.php:151
 #: includes/class-wc-accommodation-booking-product-tabs.php:106
+#: includes/class-wc-accommodation-booking-stay-rest.php:114
 msgid "Check-out time"
 msgstr ""
 
@@ -501,41 +503,81 @@ msgstr ""
 msgid "Arriving/leaving"
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:186
-msgid "Dependency check failed. Please make sure all dependencies are met."
+#: includes/class-wc-accommodation-booking-stay-rest.php:35
+msgid "A product filter is reported when it changes the store time."
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:189
-msgid "Accommodation Bookings requires WooCommerce Bookings plugin activated."
+#: includes/class-wc-accommodation-booking-stay-rest.php:43
+msgid "Effective times, stay lengths, and rates when reading a single accommodation product you can edit."
+msgstr ""
+
+#: includes/class-wc-accommodation-booking-stay-rest.php:56
+msgid "Base charge for the whole booking before rates and extras."
+msgstr ""
+
+#: includes/class-wc-accommodation-booking-stay-rest.php:96
+msgid "Accommodation Bookings"
+msgstr ""
+
+#: includes/class-wc-accommodation-booking-stay-rest.php:120
+msgid "Store-local time in HH:MM format. An empty value uses the booking form fallback."
+msgstr ""
+
+#: includes/class-wc-accommodation-booking-stay-rest.php:160
+msgid "Use a valid local time in HH:MM format or an empty string."
+msgstr ""
+
+#: includes/class-wc-accommodation-booking-stay-rest.php:164
+msgid "The saved accommodation times are invalid. Save them in Bookings settings first."
+msgstr ""
+
+#: includes/class-wc-accommodation-bookings-plugin.php:191
+msgid "Get accommodation stay rules"
 msgstr ""
 
 #: includes/class-wc-accommodation-bookings-plugin.php:192
+msgid "Read check-in, check-out, and stay limits for one accommodation product."
+msgstr ""
+
+#: includes/class-wc-accommodation-bookings-plugin.php:219
+msgid "Accommodation product not found."
+msgstr ""
+
+#: includes/class-wc-accommodation-bookings-plugin.php:282
+msgid "Dependency check failed. Please make sure all dependencies are met."
+msgstr ""
+
+#: includes/class-wc-accommodation-bookings-plugin.php:285
+msgid "Accommodation Bookings requires WooCommerce Bookings plugin activated."
+msgstr ""
+
+#: includes/class-wc-accommodation-bookings-plugin.php:288
 msgid "Accommodation Bookings requires WooCommerce Bookings version 3.10+."
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:195
+#: includes/class-wc-accommodation-bookings-plugin.php:291
 msgid "Accommodation Bookings requires PHP version 7.4+."
 msgstr ""
 
 #. translators: %s WC download URL link.
-#: includes/class-wc-accommodation-bookings-plugin.php:215
+#: includes/class-wc-accommodation-bookings-plugin.php:311
 #, php-format
 msgid "Accommodation Bookings requires WooCommerce to be installed and active. You can download %s here."
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:406
+#: includes/class-wc-accommodation-bookings-plugin.php:506
 msgid "View Documentation"
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:406
+#: includes/class-wc-accommodation-bookings-plugin.php:506
 msgid "Docs"
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:407
+#: includes/class-wc-accommodation-bookings-plugin.php:507
 msgid "Visit Premium Customer Support Forum"
 msgstr ""
 
-#: includes/class-wc-accommodation-bookings-plugin.php:407
+#: includes/class-wc-accommodation-bookings-plugin.php:507
 msgid "Premium Support"
 msgstr ""
 
